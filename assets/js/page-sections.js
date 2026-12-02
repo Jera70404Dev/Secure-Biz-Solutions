@@ -117,7 +117,7 @@ PAGES.faq=()=>heroCenter('Hero ? white, centered','Frequently asked questions',`
  +finalBand();
 
 PAGES.contact=()=>heroCenter('Hero ? white, centered','Talk to a funding advisor','Call us or send a message. We reply the same business day.')
- +sec('Contact block ? white · 40/60 columns, no address, no map','white',`<div class="two" style="grid-template-columns:2fr 3fr;align-items:start"><div class="boxg blk"><div><div class="small">Phone</div>${phone()}</div><div><div class="small">Hours</div>Monday to Friday, 9 a.m. to 5 p.m. ET</div><a href="${L('get-funded')}">Ready to apply? Get Funded →</a></div>
+ +sec('Contact block ? white · 40/60 columns, no address, no map','white',`<div class="two" style="grid-template-columns:2fr 3fr;align-items:start"><div class="boxg blk"><div><div class="small">Phone</div>${phone()}</div><div><a href="sms:${g.SBS_CONFIG.phone.number}">Text ${g.SBS_CONFIG.phone.display}</a></div><div><div class="small">Hours</div>Monday to Friday, 9 a.m. to 5 p.m. ET</div><a href="${L('get-funded')}">Ready to apply? Get Funded →</a></div>
  <div class="blk"><h2>Send us a message</h2>${embed('contact')}</div></div>`)
  +finalBand();
 

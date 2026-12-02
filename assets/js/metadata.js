@@ -11,7 +11,7 @@
     about:['About Secure Biz Solutions','Secure Biz Solutions helps small and mid-sized businesses find funding that fits, with one dedicated advisor and a network of lending partners.'],
     faq:['Business Funding FAQ','Answers to common questions about applying, qualifying, funding speed, costs and merchant services.'],
     contact:['Contact Secure Biz Solutions','Talk to a funding advisor. Call or send us a message, Monday to Friday, 9 a.m. to 5 p.m. ET.'],
-    'privacy-policy':['Privacy Policy',null], terms:['Terms of Service',null],
+    'privacy-policy':['Privacy Policy',null], terms:['Terms of Use',null],
     'get-funded':['Get Funded','See your funding options in about three minutes. Free, with no obligation.'],
     'your-options':['Your Funding Options',null],
     'thank-you-merchant':['Thank You',null], 'thank-you-follow-up':['Thank You',null], 'thank-you-fresh-start':['Thank You',null],

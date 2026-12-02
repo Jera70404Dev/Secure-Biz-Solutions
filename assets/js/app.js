@@ -45,6 +45,7 @@
     root.innerHTML=r.html;document.body.dataset.page=r.key;document.body.classList.toggle('hasbar',!r.simple);metadata(r);renderCount++;
     wire();mountForms(attribution(params),cameFrom);track(r,renderCount);
     if(!initial){window.scrollTo({top:0,behavior:'instant'});document.getElementById('main').focus({preventScroll:true});document.getElementById('route-status').textContent=r.title;}
+    if(state.key==='terms'&&(location.hash==='#sms'||state.query.get('section')==='sms'))document.getElementById('sms')?.scrollIntoView();
   }
   function wire(){
     const dialog=document.getElementById('mobile-menu'),opener=document.getElementById('menuOpen');
