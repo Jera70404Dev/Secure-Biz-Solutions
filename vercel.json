@@ -4,8 +4,8 @@
   "trailingSlash": true,
   "redirects": [
     {
-      "source": "/Secure-Biz-Solutions/:path*",
-      "destination": "/:path*",
+      "source": "/Secure-Biz-Solutions/:path*/",
+      "destination": "/:path*/",
       "permanent": true
     }
   ]
