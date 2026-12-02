@@ -1,0 +1,12 @@
+{
+  "buildCommand": "SBS_SITE_URL=https://secure-biz-solutions.vercel.app node scripts/build-pages.mjs",
+  "outputDirectory": "dist",
+  "trailingSlash": true,
+  "redirects": [
+    {
+      "source": "/Secure-Biz-Solutions/:path*",
+      "destination": "/:path*",
+      "permanent": true
+    }
+  ]
+}
